@@ -21,7 +21,7 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExampleServiceClient interface {
-	//RPC has also its own comment
+	// RPC has also its own comment
 	ExampleCall1(ctx context.Context, in *n2.ExampleMessage1, opts ...grpc.CallOption) (*n2.ReturnType, error)
 	ExampleCall2(ctx context.Context, in *n3.ExampleMessage2, opts ...grpc.CallOption) (*n2.ReturnType, error)
 	ExampleCall3(ctx context.Context, in *ExampleMessage3, opts ...grpc.CallOption) (*n2.ReturnType, error)
@@ -76,7 +76,7 @@ func (c *exampleServiceClient) ExampleCall4(ctx context.Context, in *n4.ExampleM
 // All implementations must embed UnimplementedExampleServiceServer
 // for forward compatibility
 type ExampleServiceServer interface {
-	//RPC has also its own comment
+	// RPC has also its own comment
 	ExampleCall1(context.Context, *n2.ExampleMessage1) (*n2.ReturnType, error)
 	ExampleCall2(context.Context, *n3.ExampleMessage2) (*n2.ReturnType, error)
 	ExampleCall3(context.Context, *ExampleMessage3) (*n2.ReturnType, error)

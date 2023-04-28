@@ -18,7 +18,7 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type Root2ExampleServiceClient interface {
-	//RPC has also its own comment
+	// RPC has also its own comment
 	Root2ExampleCall1(ctx context.Context, in *ExampleMessage1, opts ...grpc.CallOption) (*ReturnType, error)
 }
 
@@ -43,7 +43,7 @@ func (c *root2ExampleServiceClient) Root2ExampleCall1(ctx context.Context, in *E
 // All implementations must embed UnimplementedRoot2ExampleServiceServer
 // for forward compatibility
 type Root2ExampleServiceServer interface {
-	//RPC has also its own comment
+	// RPC has also its own comment
 	Root2ExampleCall1(context.Context, *ExampleMessage1) (*ReturnType, error)
 	mustEmbedUnimplementedRoot2ExampleServiceServer()
 }
